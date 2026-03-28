@@ -1,0 +1,7 @@
+li.book {
+  display: grid;
+}
+
+li.book figure {
+  height: 10%;
+}
