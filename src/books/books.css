@@ -2,6 +2,6 @@ li.book {
   display: grid;
 }
 
-li.book figure {
-  height: 10%;
+#book figure {
+  max-height: 50px;
 }

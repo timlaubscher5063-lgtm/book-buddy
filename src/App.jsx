@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router";
 import Books from "./books/Books";
-import Layout from "./layout/Layout";
+import Layout from "./Layout/Layout.jsx";
+import Login from "./auth/Login";
 export default function App() {
   return (
     <>
@@ -8,6 +9,7 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/books" element={<Books />} />
           <Route index element={<Books />} />
+          <Route path="/login" element={<Login />} />
         </Route>
       </Routes>
     </>
