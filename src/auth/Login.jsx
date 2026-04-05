@@ -12,11 +12,11 @@ export default function Login() {
   const tryLogin = async (formData) => {
     setError(null);
 
-    const username = formData.get("username");
+    const email = formData.get("email");
     const password = formData.get("password");
     try {
-      await login({ username, password });
-      navigate("/activities");
+      await login({ email, password });
+      navigate("/books");
     } catch (e) {
       setError(e.message);
     }
@@ -27,8 +27,8 @@ export default function Login() {
       <h1>Log in to your account</h1>
       <form action={tryLogin}>
         <label>
-          Username
-          <input type="text" name="username" required />
+          Email
+          <input type="email" name="email" required />
         </label>
         <label>
           Password
