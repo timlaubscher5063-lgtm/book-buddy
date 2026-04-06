@@ -10,3 +10,15 @@ export async function getBooks() {
     return [];
   }
 }
+
+export async function getBook(id) {
+  console.log(id);
+  try {
+    const response = await fetch(API + "/books/" + id);
+    const result = await response.json();
+    return result;
+  } catch (e) {
+    console.error(e);
+    return null;
+  }
+}

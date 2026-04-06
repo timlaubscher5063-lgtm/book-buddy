@@ -4,6 +4,7 @@ import Layout from "./Layout/Layout.jsx";
 import Login from "./auth/Login";
 import Register from "./auth/Register";
 import Error404 from "./Error404.jsx";
+import Book from "./books/Book.jsx";
 export default function App() {
   return (
     <>
@@ -14,6 +15,7 @@ export default function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="*" element={<Error404 />} />
+          <Route path="/books/:id" element={<Book />} />
         </Route>
       </Routes>
     </>
