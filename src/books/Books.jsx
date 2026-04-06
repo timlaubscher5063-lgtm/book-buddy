@@ -18,7 +18,7 @@ export default function books(bookList) {
   return (
     <>
       <h1>Catalog</h1>
-      <ul>
+      <ul id="books">
         {books.map((book) => (
           <BookCard key={book.id} book={book} />
         ))}
@@ -30,14 +30,14 @@ export default function books(bookList) {
 function BookCard({ book }) {
   return (
     <li className="book">
-      <figure>
+      <figure className="bookCard">
         <img src={book.coverimage} alt={"Cover of " + book.title} />
       </figure>
       <div>
         <h2>
           <Link to={"/books/" + book.id}>{book.title}</Link>
         </h2>
-        <p>{book.author}</p>
+        <p className="author">{book.author}</p>
         <p>{book.description}</p>
       </div>
     </li>

@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useAuth } from "../auth/AuthContext";
 import { useNavigate, useParams } from "react-router";
+import "./books.css";
 
 import { getBook } from "../api/books";
 
@@ -27,7 +28,7 @@ export default function Book() {
       </figure>
       <section>
         <h1>{book.title}</h1>
-        <p>{book.author}</p>
+        <p className="author">{book.author}</p>
         <p>{book.description}</p>
         {token && <ReserveButton book={book} />}
       </section>

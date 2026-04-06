@@ -1,7 +1,46 @@
+#books {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+}
+
 li.book {
   display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1ch;
+  background: #eee;
+  padding: 0.5rem;
+}
+
+li.book figure {
+  height: 8rem;
+}
+
+li.book .author {
+  font-weight: bold;
+}
+
+p.author {
+  font-weight: bold;
+}
+
+#book {
+  display: grid;
+  gap: 1ch;
 }
 
 #book figure {
-  max-height: 50px;
+  max-height: 50vh;
+}
+
+#book section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+@media (width >= 450px) {
+  #book {
+    grid-template-columns: 1fr 2fr;
+  }
 }
