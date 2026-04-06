@@ -9,12 +9,14 @@ function Navbar() {
       <nav>
         <NavLink to="/books">Books</NavLink>
         {token ? (
-          <NavLink onClick={() => logout()}>Log out</NavLink>
-        ) : (
           <>
-            <NavLink to="/register">Register</NavLink>
-            <NavLink to="/login">Login</NavLink>
+            <NavLink to="/account">Account</NavLink>
+            <a href="#" onClick={() => logout()}>
+              Log out
+            </a>
           </>
+        ) : (
+          <NavLink to="/login">Login</NavLink>
         )}
       </nav>
     </header>
